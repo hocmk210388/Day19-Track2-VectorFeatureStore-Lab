@@ -26,5 +26,5 @@ RRF với `k = 60` ghép hai ranking khác nhau mà không cần huấn luyện 
 
 ## Bonus challenge
 
-- [ ] Đã làm bonus (xem `bonus/`)
+- [ ] Chưa làm bonus (xem `bonus/`)
 - [ ] Pair work với: _[tên nếu có]_
